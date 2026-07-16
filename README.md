@@ -1,11 +1,14 @@
 # Rutina Torso / Pierna — Princess Carry
 
+Publicado en: https://coderalexis.github.io/rutina-princess-carry-web/
+
 Sitio estático y responsivo para GitHub Pages. No usa frameworks ni requiere compilación.
 
 ## Incluye
 
 - Rutina de lunes, martes, jueves y viernes.
 - Selector entre gimnasio y casa.
+- Botón de técnica en cada ejercicio, enlazado a su animación; sigue la variante de gimnasio o casa que esté activa.
 - Progreso semanal guardado en `localStorage`.
 - Temporizador de 60, 90, 120 y 180 segundos.
 - Plan progresivo de 8 semanas para practicar el princess carry.
